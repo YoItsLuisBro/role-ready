@@ -1,0 +1,48 @@
+:root {
+  --color-bg: #f3efe6;
+  --color-panel: #fff7cc;
+  --color-paper: #fffdf8;
+  --color-text: #111111;
+  --color-accent: #ff6b2c;
+}
+
+@theme inline {
+  --color-role-bg: var(--color-bg);
+  --color-role-panel: var(--color-panel);
+  --color-role-paper: var(--color-paper);
+  --color-role-text: var(--color-text);
+  --color-role-accent: var(--color-accent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  button,
+  a {
+    transition:
+      transform 120ms ease,
+      box-shadow 120ms ease,
+      background-color 120ms ease,
+      color 120ms ease;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --color-accent: #ff7a45;
+  }
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  header {
+    display: none !important;
+  }
+
+  main {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+}
+
